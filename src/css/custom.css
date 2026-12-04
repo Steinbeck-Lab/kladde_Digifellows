@@ -608,6 +608,11 @@ blockquote .kl-print {
   max-width: 100%;
 }
 
+.theme-admonition-note a{
+  color: var(--kl-ink-soft);
+  text-decoration-color: var(--kl-ink-soft);
+}
+
 /* ── Folding boxes: tips that open in place ─────────────────────────────── */
 
 /*
