@@ -842,9 +842,15 @@ blockquote .kl-print {
   transition: color 150ms var(--kl-ease);
 }
 
-.kl-gloss:hover,
-.kl-gloss:focus {
+.kl-gloss--open,
+.kl-gloss:focus-visible {
   color: var(--kl-green);
+}
+
+@media (hover: hover) {
+  .kl-gloss:hover {
+    color: var(--kl-green);
+  }
 }
 
 .kl-gloss-note {
@@ -868,10 +874,20 @@ blockquote .kl-print {
   transition: opacity 150ms var(--kl-ease);
 }
 
-/* :focus, not :focus-visible — a tap has no hover to fall back on. */
-.kl-gloss:hover .kl-gloss-note,
-.kl-gloss:focus .kl-gloss-note {
+/*
+ * A tap toggles .kl-gloss--open (Gloss/index.js), and the next tap anywhere closes it. Hover is
+ * kept to real pointers, because a phone leaves :hover stuck on the last word tapped, and focus to
+ * the keyboard, because a tap also focuses the word and would hold the note open.
+ */
+.kl-gloss--open .kl-gloss-note,
+.kl-gloss:focus-visible .kl-gloss-note {
   opacity: 1;
+}
+
+@media (hover: hover) {
+  .kl-gloss:hover .kl-gloss-note {
+    opacity: 1;
+  }
 }
 
 /* ── Footnotes: small print at the foot of the entry ────────────────────── */
@@ -1170,7 +1186,8 @@ blockquote .kl-print {
     position: static;
   }
 
-  .markdown p:has(.kl-gloss) {
+  /* Any text block can hold a gloss, not only a paragraph: the TLC gloss sits in a list item. */
+  .markdown :is(p, li, dd, td, blockquote):has(.kl-gloss) {
     position: relative;
   }
 
