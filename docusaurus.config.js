@@ -124,6 +124,7 @@ const config = {
             title: 'Powered by',
             items: [
               { label: 'cheminfo', href: 'https://cheminfo.github.io/' },
+              { label: 'vibrations.cheminfo', href: 'https://vibrations.cheminfo.org/'},
               { label: 'NMRium', href: 'https://www.nmrium.com/' },
             ],
           },
