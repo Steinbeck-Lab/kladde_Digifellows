@@ -1181,21 +1181,14 @@ blockquote .kl-print {
     font-size: 1.18rem;
   }
 
-  /* No room to centre a note over one word: it opens above the paragraph instead. */
-  .kl-gloss {
-    position: static;
-  }
-
-  /* Any text block can hold a gloss, not only a paragraph: the TLC gloss sits in a list item. */
-  .markdown :is(p, li, dd, td, blockquote):has(.kl-gloss) {
-    position: relative;
-  }
-
+  /*
+   * No room to centre a note over one word: it spans the word's text block instead, directly
+   * above the word's first line. Gloss/index.js measures the block when the note opens.
+   */
   .kl-gloss-note {
-    right: 0;
     bottom: calc(100% + 0.4rem);
-    left: 0;
-    width: auto;
+    left: var(--kl-gloss-left, 0);
+    width: var(--kl-gloss-width, min(26rem, 80vw));
     max-width: none;
     transform: none;
   }

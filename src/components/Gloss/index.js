@@ -27,13 +27,29 @@ export default function Gloss({note, children}) {
     };
   }, [open]);
 
+  // On phones the note spans its text block but sits on the word's first line: measure how far
+  // the block starts left of that line, and how wide it is, for the CSS to use.
+  const place = () => {
+    const word = ref.current;
+    const block = word.closest('p, li, dd, td, blockquote') ?? word.parentElement;
+    const firstLine = word.getClientRects()[0];
+    const area = block.getBoundingClientRect();
+    word.style.setProperty('--kl-gloss-left', `${area.left - firstLine.left}px`);
+    word.style.setProperty('--kl-gloss-width', `${area.width}px`);
+  };
+
+  const toggle = () => {
+    if (!open) place();
+    setOpen(!open);
+  };
+
   return (
     <span
       ref={ref}
       className={open ? 'kl-gloss kl-gloss--open' : 'kl-gloss'}
       tabIndex={0}
       aria-describedby={id}
-      onClick={() => setOpen((wasOpen) => !wasOpen)}>
+      onClick={toggle}>
       {children}
       <span className="kl-gloss-note" role="tooltip" id={id}>
         {note}
