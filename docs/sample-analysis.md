@@ -5,7 +5,7 @@ description: Entry for information such as melting point, GC-result and IR-spect
 
 > *The following instructions are only based on OC2-Praktikum.*
 
-## 1. Click `Add product`
+## 1. Click <span class="function-icon">Add product</span>
 
 1. Enter a customised batch name specific to the fraction of your sample (e.g. Sandmeyer, first fraction = `SM-Fr1`).
 2. A pop-up window would prompt you to specify the molecule for this product, which is already standing in your scheme (chemical editor). Information about the molecule such as the molecular formula, molecular weight and the theoretical yield would be generated automatically. Your product has by default 100% purity. 
