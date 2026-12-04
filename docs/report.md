@@ -6,7 +6,7 @@ pagination_next: null
 
 ## Report of a single reaction
 
-Return to your ELN entry. The easiest way is simply to click <img class="function-icon" alt="print report" src="../assets/report/img_report-print-report.png"> to save it as a PDF with the default template.
+Return to your ELN entry. The easiest way is simply to click <img class="function-icon-png" alt="print report" src="../assets/report/img_report-print-report.png"> to save it as a PDF with the default template.
 
 <details>
   <summary><strong>Adding images and diagrams</strong></summary>
@@ -17,8 +17,8 @@ Return to your ELN entry. The easiest way is simply to click <img class="functio
 
 ## Report of a multistep synthesis
 
-1. Open the ELN tab <img class="function-icon" alt="ELN" src="../assets/report/img_report-ELN.png"> then click "Report" <img class="function-icon" alt="Report" src="../assets/report/img_report-ELN-report.png">.
-2. Select the reactions in the correct order. Select a format according to your needs and export it by clicking <img class="function-icon" alt="print report" src="../assets/report/img_report-print-report.png">.
+1. Open the ELN tab <img class="function-icon-png" alt="ELN" src="../assets/report/img_report-ELN.png"> then click <span class="cite-page-original">Report</span> <img class="function-icon-png" alt="Report" src="../assets/report/img_report-ELN-report.png">.
+2. Select the reactions in the correct order. Select a format according to your needs and export it by clicking <img class="function-icon-png" alt="print report" src="../assets/report/img_report-print-report.png">.
 
 ![generating a multistep report](/assets/report/img_report-multistep.gif)
 

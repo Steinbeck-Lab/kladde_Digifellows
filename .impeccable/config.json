@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "ubuntu",
+        "createdAt": "2026-12-04T12:05:21.746Z",
+        "reason": "User asked for .function-icon to use the same font as the SciPeaks button screenshot (img_nmr-add-sample.png, Ubuntu Bold); documented as Button Font in DESIGN.md prose"
+      }
+    ]
+  }
+}

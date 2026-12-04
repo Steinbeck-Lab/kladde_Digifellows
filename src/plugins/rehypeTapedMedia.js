@@ -12,7 +12,7 @@ function classesOf(node) {
   if (Array.isArray(value)) return value;
   return typeof value === 'string' ? value.split(/\s+/) : [];
 }
-const INLINE = 'function-icon'; // to disable the default image block setting and instead inline image for icons
+const INLINE = 'function-icon-png'; // to disable the default image block setting and instead inline image for icons
 
 function isPrint(node) {
   if (node.type !== 'element') return false;

@@ -146,7 +146,7 @@ relative to the page, as the guides do, and run `npm run check-media` afterwards
 
 Every `<img>` and every `<video>` is framed as a taped-in print automatically, and a percentage
 `width` becomes the width of that frame; a print never grows wider than the text. Two kinds of
-image stay inline instead: anything with `class="function-icon"` (a button or key shown inside a
+image stay inline instead: anything with `class="function-icon-png"` (a button or key shown inside a
 sentence) and anything carrying an inline `style`. Team photos use
 `class="kl-portrait"` and the person's name as `alt`. Short silent clips use
 `autoplay muted loop playsinline` instead of `controls`.

@@ -2,7 +2,7 @@
 title: IR
 description: Tools for IR spectra simulation and analysis.
 ---
-# <img class="function-icon" style="vertical-align: middle" src="../assets/ir/img_ir-tile-icon.png"> Infrared Spectroscopy (IR) 
+# <img class="function-icon-png" style="vertical-align: middle" src="../assets/ir/img_ir-tile-icon.png"> Infrared Spectroscopy (IR) 
 
 ## Walkthrough
 <video muted controls alt="screen recording of uploading an IR spectrum" poster="../assets/ir/thumbnail_ir-add.png">
@@ -15,13 +15,13 @@ Please consult your lab supervisor about the export of your IR dataset. `.txt` i
 
 ## 2. Upload your spectrum and perform auto-peak picking
 
-You may access the IR spectra page both from the sample page (see [Sample Analysis](../sample-analysis)), or from Home page by clicking your sample once to select then the tile "IR spectra".
+You may access the IR spectra page both from the sample page (see [Sample Analysis](../sample-analysis)), or from Home page by clicking your sample once to select then the tile <span class="cite-page-original">IR spectra</span>.
 1. Drag and drop your `.txt` file.
 2. In the pop-up window, keep the default extension `.jdx` in filename like it is. Ideally you should have exported your `.txt` with x-values in wavenumbers (cm<sup>-1</sup>) and y-values in transmittance (\%).
-3. Select the uploaded spectrum in the "List of IR files" to view. 
-4. "Auto peak picking" can be performed inside the module Preferences on the right. Enter a suitable range (in *Praktikum* usually it is 400-4000 cm<sup>-1</sup>) and click "Auto peak picking". 
-5. If too many or too few peaks are picked, adjust the "Min max ratio" accordingly. Depending on the quality of the spectrum this might need a few tries.
-> **Manual peak picking**: Press Alt + click to pick your peaks. Inside the table "IR peaks" you may view peaks that have been picked and delete the unnecessary ones.
+3. Select the uploaded spectrum in the <span class="cite-page-original" style="font-weight: 450;">List of IR files</span> to view. 
+4. Auto peak picking can be performed inside the module <span class="cite-page-original" style="font-weight: 450;">Preferences</span> on the right. Enter a suitable range (in *Praktikum* usually it is 400-4000 cm<sup>-1</sup>) and click <span class="function-icon">Auto peak picking</span>. 
+5. If too many or too few peaks are picked, adjust the <span class="cite-page-original">Min max ratio</span> accordingly. Depending on the quality of the spectrum this might need a few tries.
+> **Manual peak picking**: Hold Alt + click to pick your peaks. Inside the table <span class="cite-page-original" style="font-weight: 450;">IR peaks</span> you may view peaks that have been picked and delete the unnecessary ones.
 <details>
   <summary><strong>Controls</strong></summary> 
   <ul> 
@@ -31,8 +31,8 @@ You may access the IR spectra page both from the sample page (see [Sample Analys
   </ul>
 </details>
 
-6. You may already assign the corresponding functional groups inside the table "IR peaks". 
-7. Beneath the display module you may copy the values <img class="function-icon" alt="Export Data" src="../assets/ir/img_ir-export.png"/> and use them for your lab report. Click <img class="function-icon" alt="export as svg" src="../assets/ir/img_ir-svg.png"/> to export your spectrum as <gloss note="A scalable graphic format without losing any quality">SVG</gloss> or <img class="function-icon" alt="print" src="../assets/ir/img_ir-pdf.png"/> to save as PDF.
+6. You may already assign the corresponding functional groups inside the table <span class="cite-page-original" style="font-weight: 450;">IR peaks</span>.
+7. Beneath the display module you may copy the values <img class="function-icon-png" alt="Export Data" src="../assets/ir/img_ir-export.png"/> and use them for your lab report. Click <img class="function-icon-png" alt="export as svg" src="../assets/ir/img_ir-svg.png"/> to export your spectrum as <gloss note="A scalable graphic format without losing any quality">SVG</gloss> or <img class="function-icon-png" alt="print" src="../assets/ir/img_ir-pdf.png"/> to save as PDF.
 
 ## 3. Compare your spectrum with simulated spectrum and literature
 :::note[Coming soon: Superimposed view]
@@ -49,9 +49,9 @@ Nevertheless, if you do lack a reference spectrum for comparison, or you would l
 
 > This tool is also very helpful for studying IR in physical chemistry.
 
-1. On Home page select your sample. Select the tile "IR prediction" <img class="function-icon" alt="IR prediction" src="../assets/ir/img_ir-tile-icon.png">.
+1. On Home page select your sample. Select the tile <span class="cite-page-original">IR prediction</span> <img class="function-icon-png" alt="IR prediction" src="../assets/ir/img_ir-tile-icon.png">.
 2. If necessary, amend your molecule in the chemical editor ([tutorial](../reaction-scheme)).
-3. "Semi-empirical quantum mechanics" usually fits better. Click `Predict` to view the simulated spectrum.
+3. <span class="function-icon">semi-empirical quantum mechanics</span> usually fits better. Click <span class="function-icon">Predict</span> to view the simulated spectrum.
 > [Click here](https://docs.c6h6.org/docs/eln/uuid/10b6a7229db7dd815afcc75e77c2d6cd) to learn more about the theoretical fundamentals (e.g. force-field vs semi-empirical quantum mechanics).
 4. **The simulations only consider an isolated molecule in gas phase for which the intensities and frequencies are typically different from the experimental ones.** The intensities are particularly poor for the force-field method. Also, they do not consider any broadening effects (e.g., hydrogen bonds, solvents, rotational fine structure).
 5. Interactive visualisation of the vibration modes with JSMol:
