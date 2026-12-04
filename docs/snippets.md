@@ -35,6 +35,6 @@ This is meant for storing information on reaction conditions such as temperature
 ### Test your configuration and the automatic input of reagents `r`
 1. Return to 'Reaction' and scroll to the main text box. On the right side of the main text box you may see the previously configured predefined sentences and meta information. 
 2. Inside the text box simply type your customised key of your predefined sentence(s), type `_` and your key of the meta information configured then hit 'Space'/'Tab'/'Enter'. For reagents type `r` and the corresponding ID (`1`, `2`, ...) as listed above and hit 'Space'/'Tab'/'Enter'. Insertion of the product with `p1` is also possible.
-> After the insertion of the snippet (predef. sentences/meta info./reagent) a space is inserted *after the character* where you pressed the key. It creates a funny space in the next word between the first and second character (e.g. inserting "10 mL" right before "in" would give you "10 mLi n"). To solve this simply add a space before the next word.<br>
+> After the insertion of the snippet (predef. sentences/meta info./reagent) a space is inserted *after the character* where you pressed the key (e.g. inserting "10 mL" right before "in" would give you "10 mLi n"). To avoid this simply add a space before the next word.<br>
 > <a href="#snippets-preset" data-video="snippets-preset" data-time="172" class="kl-timestamp">Jump to 02:52</a>
 3. To amend the predefined sentences, go back to 'Prefs'; to amend meta information, change the values/text directly on the right; reagent IDs cannot be modified.
