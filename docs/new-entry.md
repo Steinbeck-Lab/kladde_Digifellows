@@ -68,7 +68,7 @@ On the page of the ELN entry enter a title of your choice for the reaction and c
 2. Enter the required amount of `mmoles` or `ml` or `g` of the reactants according to your script (*Versuchsanleitung*) and press 'Enter' to confirm. Cells in `g`, `ml`, `mmoles` and `equiv` would be automatically updated. If not, usually it is due to missing information on density or the material is a solid under standard conditions. Sometimes manual input might be required. Left click the next cell to continue.
 > Alternatively, instead of clicking, press Enter, then Tab or Shift+Tab to activate next cell for entry.
 3. Make sure you have the <span class="cite-page-original">Linked</span> checkbox on the right side checked. 
-> The `Theoretical yield` of products on the right is calculated based on the starting materials with 1 equiv.
+> The <span class="cite-page-original">Theoretical yield</span> of products on the right is calculated based on the starting materials with 1 equiv.
 4. Fill in the desired yielding of your product (e.g. in `g` 10 for liquid or 5 for solid compounds). The amount of reactants required would then be automatically updated.
 > To delete and redo entries in `g`, `ml` and `mmoles` press Delete inside the cell in `equiv`.
 5. Determine the kind of your reagents (starting materials, reactants...)
