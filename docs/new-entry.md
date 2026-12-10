@@ -19,7 +19,7 @@ To hide the unwanted entries on the overview of ELN simply click <img alt="The I
 <img alt="screenshot of customised title Sandmeyer Reaktion" src="../assets/new-entry/img_new-entry-title1.png"/>
 <img alt="screenshot of title on the overview page" src="../assets/new-entry/img_new-entry-title2.png"/>
 
-On the page of the ELN entry enter a title of your choice for the reaction and click <img alt="Save Data" class="function-icon-png" src="../assets/new-entry/img_savedata.png">. From now on your entry would be automatically saved regularly. But it is still strongly recommended to save manually after each amendment!
+On the page of the ELN entry enter a title of your choice for the reaction and click <img alt="Save Data" class="function-icon-png" src="../assets/new-entry/img_savedata.png">. Always save after each amendment!
 
 ## 3.  Add your reaction and reagents
 <tabs>
