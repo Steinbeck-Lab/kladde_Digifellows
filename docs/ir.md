@@ -15,7 +15,7 @@ Please consult your lab supervisor about the export of your IR dataset. `.txt` i
 
 ## 2. Upload your spectrum and perform auto-peak picking
 
-You may access the IR spectra page both from the sample page (see [Sample Analysis](../sample-analysis)), or from Home page by clicking your sample once to select then the tile <span class="cite-page-original">IR spectra</span>.
+You may access the IR spectra page both from the sample page (see [Sample Analysis](../sample-analysis)), or from Home page by clicking your sample once to select then the tile <span class="cite-page-original">IR spectra</span><img class="function-icon-png" alt="IR prediction" src="../assets/ir/img_ir-tile-icon.png">.
 1. Drag and drop your `.txt` file.
 2. In the pop-up window, keep the default extension `.jdx` in filename like it is. Ideally you should have exported your `.txt` with x-values in wavenumbers (cm<sup>-1</sup>) and y-values in transmittance (\%).
 3. Select the uploaded spectrum in the <span class="cite-page-original" style="font-weight: 450;">List of IR files</span> to view. 
