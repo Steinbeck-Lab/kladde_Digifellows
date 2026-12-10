@@ -20,7 +20,7 @@ The [NMR Platform FSU Jena](https://www.nmr.uni-jena.de/de/index.php) has alread
     <ul>
       <li>From <a href="https://www.nmr.uni-jena.de/de/index.php">NMR Platform FSU Jena</a>
         <ol style="list-style-type: decimal">
-          <li>Click "Create measurement request". This link redirects to the specific Home page of SciPeaks for the practical course.</li>
+          <li>Click "Create measurement request". This link redirects to the general Home page of SciPeaks (without "/praktikum") instead of the one specific for the practical course.</li>
           <li>Go to the <span class="cite-page-original">NMR</span> tab, select a sample, click <span class="cite-page-original">NMR request</span> <img class="function-icon-png" alt="NMR request" src="../assets/nmr/img_nmr-NMR-request.png">.</li>
         </ol>
       </li>
